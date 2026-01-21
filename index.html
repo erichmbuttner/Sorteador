@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorteador de Números</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container-principal">
+        <div class="container">
+            <div class="container__ conteudo">
+                <div class="container__informacoes">
+                    <div class="container__texto">
+                        <h1>Sorteador<span class="container__texto-azul"> de números</span></h1>
+                        <div class="container__campo">
+                            <label class="texto__paragrafo">Quantidade de números</label>
+                            <input class="container__input" id="quantidade" type="number" min="1">
+                        </div>
+                        <div class="container__campo">
+                            <label class="texto__paragrafo">Do número</label>
+                            <input class="container__input" id="de" type="number">
+                        </div>
+                        <div class="container__campo">
+                            <label class="texto__paragrafo">Até o número</label>
+                            <input class="container__input" id="ate" type="number">
+                        </div>
+                    </div>
+                                        <div class="container__campo slider-wrapper">
+                            <label class="switch">
+                                <input type="checkbox" id="nao-repetir">
+                                <span class="slider round"></span>
+                            </label>
+                            <label class="texto__paragrafo" for="nao-repetir">Não repetir número</label>
+                        </div>
+
+                        <div class="chute container__botoes">
+                        <button onclick="sortear()" id="btn-sortear" class="container__botao">Sortear</button>
+                        <button onclick="reiniciar()" id="btn-reiniciar" class="container__botao-desabilitado" disabled>Reiniciar</button>
+                    </div>
+
+                    <div class="container__texto" id="resultado">
+                        <label class="texto__paragrafo">Números sorteados: nenhum até agora</label>
+                    </div>
+
+                    <div class="container__informacoes-footer">
+                        <div class="info-item">
+                            <span class="texto__destaque">Como funciona o sorteador de números?</span>
+                            <p class="texto__paragrafo-pequeno">O sorteador utiliza um algoritmo de geração aleatória para criar números dentro do intervalo especificado pelo usuário.</p>
+                        </div>
+                        <div class="info-item">
+                            <span class="texto__destaque">Posso escolher o intervalo dos números?</span>
+                            <p class="texto__paragrafo-pequeno">Sim, você pode definir os valores mínimo e máximo para o intervalo dos números sorteados.</p>
+                        </div>
+                    </div>
+                </div>
+                <img src="./assets/img/ia.png" alt="Uma pessoa com um capacete de astronauta conectada a diversos fios móveis" class="container__imagem-pessoa" />
+            </div>
+        </div>
+        <img src="./assets/img/Ellipse 1.png" alt="" class="container__imagem-grafismo">
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
